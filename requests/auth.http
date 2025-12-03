@@ -1,0 +1,12 @@
+POST http://localhost:3000/auth/login
+Content-Type: application/json
+
+{
+    "username": "john_doe",
+    "password": "password123"
+}
+
+###
+
+GET http://localhost:3000/auth/me
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwidXNlcm5hbWUiOiJqb2huX2RvZSIsImlhdCI6MTc2NDc2MzUwOSwiZXhwIjoxNzY0ODQ5OTA5fQ.ds79dnHTWyYUEEcZnc6dVHn8Db0aUTl0P6rC03qiT34
