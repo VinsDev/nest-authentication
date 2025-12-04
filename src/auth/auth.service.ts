@@ -1,20 +1,9 @@
 import { Injectable, UnauthorizedException } from '@nestjs/common';
 import { JwtService } from '@nestjs/jwt';
-import { User, UsersService } from 'src/users/users.service';
-
-export type AuthInput = {
-    username: string;
-    password: string;
-}
-export type SignInData = {
-    userId: string;
-    username: string;
-}
-export type AuthResult = {
-    accessToken: string;
-    userId: string;
-    username: string;
-}
+import { UsersService } from 'src/users/users.service';
+import { AuthInput } from './dto/auth-input.dto';
+import { SignInData } from './dto/sign-in-data.dto';
+import { AuthResult } from './dto/auth-result.dto';
 
 @Injectable()
 export class AuthService {
